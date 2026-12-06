@@ -3,4 +3,8 @@ belajar untuk menjadi ultramen
 tambahin lagi
 tambahan lagi dan lagi
 tambah komentar baru
-tambah komen aneh
+<<<<<<< HEAD
+tambah komen line 6
+=======
+tambah komen line 6
+>>>>>>> branch-baru1
